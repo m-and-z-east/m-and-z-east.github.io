@@ -497,7 +497,6 @@ footer .footer-below {
 
 header .intro-text .name {
   font-family: 'Atma', cursive;
-  font-weight: 500;
-  color: #{{ site.color.secondary }};
+  font-weight: 600;
   text-transform: none;
 }
