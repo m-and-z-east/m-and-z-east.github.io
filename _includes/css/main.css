@@ -497,7 +497,7 @@ footer .footer-below {
 
 header .intro-text .name {
   font-family: 'Cabin Sketch', cursive;
-  font-weight: normal;
+  font-weight: bold;
   color: #{{ site.color.secondary }};
   text-transform: none;
 }
