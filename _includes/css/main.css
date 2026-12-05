@@ -101,7 +101,7 @@ header .intro-text .name {
     text-transform: uppercase;
     font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-size: 2em;
-    font-weight: 400;
+    font-weight: 700;
 }
 
 header .intro-text .skills {
@@ -497,4 +497,5 @@ footer .footer-below {
 
 header .intro-text .name {
   font-family: 'Cabin Sketch', cursive;
+  font-weight: normal;
 }
