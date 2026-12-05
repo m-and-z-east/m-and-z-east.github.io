@@ -494,3 +494,7 @@ footer .footer-below {
   font-weight: 700;
   font-style: normal;
 }
+
+header .intro-text .name {
+  font-family: 'Cabin Sketch', cursive;
+}
