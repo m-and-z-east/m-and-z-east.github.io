@@ -497,7 +497,7 @@ footer .footer-below {
 
 header .intro-text .name {
   font-family: 'Birthstone', cursive;
-  font-weight: normal;
+  font-weight: 500;
   color: #{{ site.color.secondary }};
   text-transform: none;
 }
