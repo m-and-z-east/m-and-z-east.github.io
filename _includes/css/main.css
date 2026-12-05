@@ -499,4 +499,5 @@ header .intro-text .name {
   font-family: 'Cabin Sketch', cursive;
   font-weight: normal;
   color: #{{ site.color.secondary }};
+  text-transform: none;
 }
