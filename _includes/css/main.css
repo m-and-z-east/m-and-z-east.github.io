@@ -500,3 +500,16 @@ header .intro-text .name {
   font-weight: 600;
   text-transform: none;
 }
+
+.product-info { text-align: center; padding: 15px 0 5px; }
+.product-info .product-name {
+    margin: 0;
+    font-size: 1.1em;
+    letter-spacing: 2px;
+}
+.product-info .product-price {
+    margin: 4px 0 0;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--mz-evergreen);
+}
