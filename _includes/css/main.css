@@ -673,3 +673,16 @@ footer .footer-below {
 .floating-label-form-group-with-focus label { color: var(--mz-geyser); }
 
 header .header-social { margin-top: 40px; }
+
+.product-info { text-align: center; padding: 15px 0 5px; }
+.product-info .product-name {
+    margin: 0;
+    font-size: 1.1em;
+    letter-spacing: 2px;
+}
+.product-info .product-price {
+    margin: 4px 0 0;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--mz-evergreen);
+}
