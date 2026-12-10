@@ -1,27 +1,27 @@
 <!-- Portfolio Grid Section -->
-<div id="shirts">
+<div id="clothing">
   <section id="portfolio">
     <div class="container portfolio-flex-grid">
       <div class="row">
         <div class="col-lg-12 text-center">
-          <h2>T-Shirts</h2>
+          <h2>Clothing</h2>
           <hr class="star-primary">
         </div>
       </div>
       <div class="portfolio-flex-row">
-        {% for shirt in site.data.shirts %}
+        {% for item in site.data.clothing %}
         <div class="portfolio-flex-item portfolio-item">
-          <a href="{{ shirt.link }}" class="portfolio-link" target="_blank" rel="noopener">
+          <a href="{{ item.link }}" class="portfolio-link" target="_blank" rel="noopener">
             <div class="caption">
               <div class="caption-content">
                 <i class="fa-solid fa-cart-plus fa-3x"></i>
               </div>
             </div>
-            <img src="img/shirts/{{ shirt.img }}" class="img-responsive" alt="{{ shirt.name }}">
+            <img src="img/clothing/{{ item.img }}" class="img-responsive" alt="{{ item.name }}">
           </a>
           <div class="product-info">
-            <h3 class="product-name">{{ shirt.name }}</h3>
-            <p class="product-price">Price: {{ shirt.price }}</p>
+            <h3 class="product-name">{{ item.name }}</h3>
+            <p class="product-price">Price: {{ item.price }}</p>
           </div>
         </div>
         {% endfor %}
