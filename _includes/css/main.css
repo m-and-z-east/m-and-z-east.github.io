@@ -32,7 +32,7 @@ h4,
 h5,
 h6 {
     text-transform: uppercase;
-    font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 700;
 }
 
@@ -99,7 +99,7 @@ header img {
 header .intro-text .name {
     display: block;
     text-transform: uppercase;
-    font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-size: 2em;
     font-weight: 700;
 }
@@ -150,7 +150,7 @@ header .intro-text .skills {
 
 .navbar {
     text-transform: uppercase;
-    font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 700;
 }
 
@@ -483,20 +483,180 @@ footer .footer-below {
     -webkit-transform: translateZ(0);
 }
 
-.cabin-sketch-regular {
-  font-family: "Cabin Sketch", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+/* ==========================================================
+   M+Z East - Yellowstone poster theme
+   Fonts: Oswald (headings) + Lato (body)
+   Colors: deep blue #173D50, geyser #168FC1, evergreen #315D59,
+           glacier #B8DCE0, ivory #F0E9D5
+   ========================================================== */
+:root {
+    --mz-deep: #{{ site.color.secondary }};
+    --mz-deep-dark: #{{ site.color.secondary-dark }};
+    --mz-geyser: #{{ site.color.primary }};
+    --mz-evergreen: #{{ site.color.evergreen }};
+    --mz-glacier: #{{ site.color.glacier }};
+    --mz-ivory: #{{ site.color.ivory }};
 }
 
-.cabin-sketch-bold {
-  font-family: "Cabin Sketch", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+body {
+    font-family: Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color: var(--mz-deep);
+    background-color: var(--mz-ivory);
+    border-top: 0;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--mz-deep);
+}
+
+a, a:focus, a:active, a.active { color: var(--mz-geyser); }
+a:hover { color: var(--mz-evergreen); }
+
+/* Navigation: deep blue, uppercase Oswald with letter spacing */
+.navbar-default { background-color: var(--mz-deep); }
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: var(--mz-ivory);
+}
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus { color: var(--mz-glacier); }
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+    color: var(--mz-ivory);
+    background-color: var(--mz-deep-dark) !important;
+}
+.navbar-default .navbar-toggle { border-color: var(--mz-glacier); }
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus { background-color: var(--mz-deep-dark); }
+.navbar-default .navbar-toggle .icon-bar { background-color: var(--mz-ivory); }
+
+/* Hero: warm ivory poster feel, deep blue type */
+header {
+    color: var(--mz-deep);
+    background: var(--mz-ivory);
+    border-bottom: 6px double var(--mz-deep);
+}
 header .intro-text .name {
-  font-family: 'Atma', cursive;
-  font-weight: 600;
-  text-transform: none;
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight: 700;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--mz-deep);
 }
+header .intro-text .tagline {
+    display: block;
+    margin-top: 10px;
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 1.4em;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--mz-evergreen);
+}
+header .intro-text .tagline-sub {
+    margin: 10px 0 0;
+    font-size: 1.15em;
+}
+@media(min-width:768px) {
+    header .intro-text .tagline { font-size: 2em; }
+    header .intro-text .tagline-sub { font-size: 1.4em; }
+}
+
+/* Star dividers */
+hr.star-light, hr.star-primary { border-color: var(--mz-deep); }
+hr.star-light:after,
+hr.star-primary:after {
+    color: var(--mz-deep);
+    background-color: var(--mz-ivory);
+}
+#shirts hr.star-primary:after { background-color: var(--mz-glacier); }
+
+/* Buttons */
+.btn-primary, .btn-primary:focus {
+    color: #fff;
+    background-color: var(--mz-deep);
+    border-color: var(--mz-deep);
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.btn-primary:hover, .btn-primary:active {
+    color: #fff;
+    background-color: var(--mz-evergreen);
+    border-color: var(--mz-evergreen);
+}
+.btn-evergreen {
+    color: #fff;
+    background-color: var(--mz-evergreen);
+    border: 2px solid var(--mz-evergreen);
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 25px;
+}
+.btn-evergreen:hover, .btn-evergreen:focus {
+    color: #fff;
+    background-color: var(--mz-deep);
+    border-color: var(--mz-deep);
+}
+
+/* The round social buttons sit on ivory (header) and deep blue (footer) */
+header .btn-social {
+    color: var(--mz-deep);
+    border-color: var(--mz-deep);
+    margin-top: 0;
+}
+header .btn-social:hover, header .btn-social:focus {
+    color: #fff;
+    background: var(--mz-deep);
+    border-color: var(--mz-deep);
+}
+footer .btn-social { color: var(--mz-ivory); border-color: var(--mz-ivory); }
+footer .btn-social:hover, footer .btn-social:focus {
+    color: var(--mz-deep);
+    background: var(--mz-ivory);
+}
+
+/* Sections: ivory, with glacier blue alternating */
+section { background: var(--mz-ivory); }
+#shirts section { background: var(--mz-glacier); }
+
+/* Product cards: white, with a thin deep-blue frame */
+#portfolio .portfolio-item .portfolio-link {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid rgba(23,61,80,.15);
+    box-shadow: 0 2px 8px rgba(23,61,80,.12);
+}
+#portfolio .portfolio-item .portfolio-link .caption {
+    top: 0;
+    left: 0;
+    background: rgba({{ site.color.primary-rgb }},.88);
+}
+.portfolio-modal .modal-content { background: var(--mz-ivory); color: var(--mz-deep); }
+.portfolio-modal .close-modal .lr,
+.portfolio-modal .close-modal .lr .rl { background-color: var(--mz-deep); }
+
+/* Footer: deep blue */
+footer { color: var(--mz-ivory); }
+footer h3 { color: var(--mz-ivory); }
+footer .footer-above { background-color: var(--mz-deep); }
+footer .footer-below {
+    background-color: var(--mz-deep-dark);
+    font-family: Oswald,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.floating-label-form-group-with-focus label { color: var(--mz-geyser); }
+
+header .header-social { margin-top: 30px; }

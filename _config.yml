@@ -25,10 +25,13 @@ disqus_shortname: myshortname
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
-  primary: bfe2fc #80B3FF
-  primary-rgb: "24,288,156" #"128,179,255"
-  secondary: 2c3e50 #FD6E8A
-  secondary-dark: 233140 #A2122F
+  primary: 168FC1 # Geyser blue (links, accents)
+  primary-rgb: "23,61,80" # Deep Yellowstone blue as rgb, for overlays
+  secondary: 173D50 # Deep Yellowstone blue (text, nav, buttons, footer)
+  secondary-dark: 0F2A38 # Darker deep blue (footer bottom bar)
+  evergreen: 315D59
+  glacier: B8DCE0
+  ivory: F0E9D5
 
 # Footer settings
 footer:
