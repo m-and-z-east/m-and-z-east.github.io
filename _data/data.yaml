@@ -1,0 +1,9 @@
+- name: Life is Short, Shave Your Head (Red)
+  price: "$30"
+  img: life-is-short-red.jpg
+  link: https://m-and-z-east.printful.me/product/life-is-short-shave-your-head-t-shirt-size-red
+  
+- name: Circus Tee
+  price: "$28"
+  img: circus.png
+  link: https://your-store.printful.me/product/circus-tee
