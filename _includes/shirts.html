@@ -14,14 +14,14 @@
           <a href="{{ shirt.link }}" class="portfolio-link" target="_blank" rel="noopener">
             <div class="caption">
               <div class="caption-content">
-                <i class="fa-solid fa-cart-shopping fa-3x"></i>
+                <i class="fa-solid fa-cart-plus fa-3x"></i>
               </div>
             </div>
             <img src="img/portfolio/{{ shirt.img }}" class="img-responsive" alt="{{ shirt.name }}">
           </a>
           <div class="product-info">
             <h3 class="product-name">{{ shirt.name }}</h3>
-            <p class="product-price">{{ shirt.price }}</p>
+            <p class="product-price">Price: {{ shirt.price }}</p>
           </div>
         </div>
         {% endfor %}
