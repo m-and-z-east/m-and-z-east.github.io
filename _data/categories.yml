@@ -1,12 +1,12 @@
 # The shop collections. "slug" must match the `category:` value used in _products/*.md
-- slug: clothing
-  title: Clothing
-  blurb: Wearable humor, made to be different.
-  image: /assets/img/products/placeholder-shirt.svg
 - slug: crafts
   title: Crafts
   blurb: One-of-a-kind handcrafted pieces with personality.
   image: /assets/img/products/placeholder-craft.svg
+- slug: clothing
+  title: Clothing
+  blurb: Wearable humor, made to be different.
+  image: /assets/img/products/placeholder-shirt.svg
 - slug: coasters
   title: Coasters
   blurb: Handcrafted coasters that start conversations.
