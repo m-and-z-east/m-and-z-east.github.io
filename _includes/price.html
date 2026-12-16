@@ -1,0 +1,13 @@
+{%- comment -%}
+  Usage: {% include price.html price=29.5 %}      -> $29.50
+         {% include price.html price=28 %}        -> $28
+         {% include price.html price=28 raw=true %} -> 28.00 (for Snipcart)
+{%- endcomment -%}
+{%- assign cents = include.price | times: 100 | round | floor -%}
+{%- assign dollars = cents | divided_by: 100 | floor -%}
+{%- assign rem = cents | modulo: 100 | floor -%}
+{%- if include.raw -%}
+{{ dollars }}.{% if rem < 10 %}0{% endif %}{{ rem }}
+{%- else -%}
+${{ dollars }}{% if rem != 0 %}.{% if rem < 10 %}0{% endif %}{{ rem }}{% endif %}
+{%- endif -%}

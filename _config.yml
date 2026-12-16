@@ -1,0 +1,44 @@
+# ---- Site settings -------------------------------------------------
+title: M+Z East
+tagline: Handcrafted goods. Human-powered humor.
+description: "Handcrafted specialty goods with a sense of humor: clothing, crafts and coasters from M+Z East."
+email: m.and.z.east@gmail.com
+
+# The live address of the site (no trailing slash). Snipcart uses this to
+# verify prices, so it must match the domain you register in Snipcart.
+url: "https://m-and-z-east.github.io"
+baseurl: ""
+
+# ---- Snipcart (shopping cart + checkout) ---------------------------
+# Paste your PUBLIC API key from the Snipcart dashboard (Account > API keys).
+# Use the TEST key while building, the LIVE key when you open for business.
+snipcart:
+  api_key: "YOUR_PUBLIC_API_KEY"
+  version: "3.7.1"
+
+# ---- Social links (optional) ---------------------------------------
+# Uncomment and fill in to show them in the footer.
+# social:
+#   - name: Instagram
+#     url: https://instagram.com/yourhandle
+#   - name: Facebook
+#     url: https://facebook.com/yourpage
+
+# ---- Build settings ------------------------------------------------
+markdown: kramdown
+collections:
+  products:
+    output: true
+    permalink: /shop/:name/
+defaults:
+  - scope:
+      path: ""
+      type: products
+    values:
+      layout: product
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

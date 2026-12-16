@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">M+Z East</p>
+      <p>{{ site.tagline }}</p>
+    </div>
+    <div>
+      <h2 class="footer-heading">Shop</h2>
+      <ul>
+        {% for cat in site.data.categories %}
+        <li><a href="{{ '/shop/' | append: cat.slug | append: '/' | relative_url }}">{{ cat.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-heading">Get in touch</h2>
+      <ul>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {% for s in site.social %}<li><a href="{{ s.url }}" rel="noopener">{{ s.name }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">&copy; {{ site.time | date: "%Y" }} M+Z East</div>
+  </div>
+</footer>

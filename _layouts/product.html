@@ -1,0 +1,87 @@
+---
+layout: default
+---
+{% assign cat = site.data.categories | where: "slug", page.category | first %}
+{% assign option_label = page.option_name | default: "Size" %}
+
+<section class="section product">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="{{ '/shop/' | relative_url }}">Shop</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ '/shop/' | append: page.category | append: '/' | relative_url }}">{{ cat.title }}</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ page.title }}</span>
+    </nav>
+
+    <div class="product-layout">
+      <div class="product-media">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" width="900" height="900">
+      </div>
+
+      <div class="product-info">
+        <p class="eyebrow">{{ cat.title }}</p>
+        <h1>{{ page.title }}</h1>
+        <p class="product-price">{% include price.html price=page.price %}</p>
+
+        <div class="product-description">
+          {{ content }}
+        </div>
+
+        {% if page.details %}
+        <ul class="product-details">
+          {% for d in page.details %}<li>{{ d }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if page.sold_out %}
+          <button class="btn btn-primary" type="button" disabled>Sold out</button>
+        {% else %}
+          {% if page.options %}
+          <div class="field">
+            <label for="product-option">{{ option_label }}</label>
+            <select id="product-option" data-option-select>
+              {% for opt in page.options %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+            </select>
+          </div>
+          {% endif %}
+
+          <button class="btn btn-primary snipcart-add-item" type="button"
+            data-item-id="{{ page.sku | default: page.slug }}"
+            data-item-name="{{ page.title | escape }}"
+            data-item-price="{% include price.html price=page.price raw=true %}"
+            data-item-url="{{ page.url | absolute_url }}"
+            data-item-image="{{ page.image | absolute_url }}"
+            data-item-description="{{ page.summary | escape }}"
+            {% if page.weight %}data-item-weight="{{ page.weight }}"{% endif %}
+            {% if page.options %}
+            data-item-custom1-name="{{ option_label }}"
+            data-item-custom1-options="{{ page.options | join: '|' }}"
+            data-item-custom1-value="{{ page.options | first }}"
+            {% endif %}>
+            Add to cart
+          </button>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% assign related = site.products | where: "category", page.category %}
+{% assign shown = 0 %}
+{% capture related_html %}
+  {% for product in related %}
+    {% if product.url != page.url and shown < 3 %}
+      {% include product-card.html product=product %}
+      {% assign shown = shown | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% if shown > 0 %}
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">More {{ cat.title }}</h2>
+    <div class="grid">{{ related_html }}</div>
+  </div>
+</section>
+{% endif %}

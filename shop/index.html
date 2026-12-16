@@ -1,0 +1,32 @@
+---
+layout: default
+title: Shop
+summary: Shop all handcrafted clothing, crafts and coasters from M+Z East.
+permalink: /shop/
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>Shop</h1>
+    <p class="lead">Everything we make, all in one place.</p>
+  </div>
+</section>
+
+{% for cat in site.data.categories %}
+{% assign items = site.products | where: "category", cat.slug %}
+{% assign parity = forloop.index | modulo: 2 %}
+{% if items.size > 0 %}
+<section class="section{% if parity == 0 %} section-alt{% endif %}">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">{{ cat.title }}</h2>
+      <a class="more-link" href="{{ '/shop/' | append: cat.slug | append: '/' | relative_url }}">View all</a>
+    </div>
+    <div class="grid">
+      {% for product in items %}
+        {% include product-card.html product=product %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endfor %}

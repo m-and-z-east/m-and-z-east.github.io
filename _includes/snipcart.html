@@ -1,0 +1,13 @@
+{%- comment -%}
+  Snipcart cart + checkout. Only loads once a real public API key is set in _config.yml.
+{%- endcomment -%}
+{% if site.snipcart.api_key and site.snipcart.api_key != "YOUR_PUBLIC_API_KEY" %}
+<link rel="preconnect" href="https://app.snipcart.com">
+<link rel="preconnect" href="https://cdn.snipcart.com">
+<link rel="stylesheet" href="https://cdn.snipcart.com/themes/v{{ site.snipcart.version }}/default/snipcart.css">
+<script async src="https://cdn.snipcart.com/themes/v{{ site.snipcart.version }}/default/snipcart.js"></script>
+<div hidden id="snipcart"
+     data-api-key="{{ site.snipcart.api_key }}"
+     data-config-modal-style="side"
+     data-config-add-product-behavior="overlay"></div>
+{% endif %}
