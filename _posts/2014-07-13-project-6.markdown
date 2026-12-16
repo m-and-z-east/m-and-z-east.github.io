@@ -1,8 +1,0 @@
----
-layout: default
-modal-id: 6
-date: 2014-07-15
-img: life-is-short-red.jpg
-alt: image-alt
-description: This is a test.
----
